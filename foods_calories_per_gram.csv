@@ -1,0 +1,142 @@
+food_id,name,kcal_per_g,food_type,aliases
+apple,apple,0.52,fruit,apples|raw apple|fresh apple
+banana,banana,0.89,fruit,bananas|raw banana
+orange,orange,0.47,fruit,oranges|navel orange
+strawberry,strawberry,0.32,fruit,strawberries|fresh strawberry
+blueberry,blueberry,0.57,fruit,blueberries|fresh blueberries
+raspberry,raspberry,0.52,fruit,raspberries
+blackberry,blackberry,0.43,fruit,blackberries
+grapes,grapes,0.69,fruit,grape|red grapes|green grapes
+watermelon,watermelon,0.3,fruit,water melon
+cantaloupe,cantaloupe,0.34,fruit,melon|cantaloup
+honeydew,honeydew melon,0.36,fruit,honeydew|melon honeydew
+pineapple,pineapple,0.5,fruit,pineapples
+mango,mango,0.6,fruit,mangos
+papaya,papaya,0.43,fruit,pawpaw|papayas
+peach,peach,0.39,fruit,peaches
+pear,pear,0.57,fruit,pears
+plum,plum,0.46,fruit,plums
+cherries,cherries,0.63,fruit,cherry|sweet cherries
+kiwi,kiwifruit,0.61,fruit,kiwi|kiwis
+lemon,lemon,0.29,fruit,lemons
+lime,lime,0.3,fruit,limes
+grapefruit,grapefruit,0.42,fruit,pink grapefruit|ruby grapefruit
+pomegranate,pomegranate,0.83,fruit,pomegranate seeds|arils
+apricot,apricot,0.48,fruit,apricots
+fig,fig,0.74,fruit,figs
+dates,dates,2.82,fruit,date|medjool date|dried dates
+raisins,raisins,2.99,fruit,raisin|dried raisins
+cranberries_dried,dried cranberries,3.25,fruit,craisin|dried cranberry
+coconut_meat,coconut meat,3.54,fruit,coconut|coconut flesh
+avocado,avocado,1.6,fats,avocados|raw avocado
+tomato,tomato,0.18,vegetable,tomatoes|raw tomato
+cherry_tomato,cherry tomatoes,0.18,vegetable,cherry tomato|grape tomato
+cucumber,cucumber,0.16,vegetable,cucumbers|raw cucumber
+lettuce_iceberg,iceberg lettuce,0.14,vegetable,lettuce|iceberg
+lettuce_romaine,romaine lettuce,0.17,vegetable,romaine|cos lettuce
+spinach,spinach,0.23,vegetable,spinach leaves|raw spinach
+kale,kale,0.35,vegetable,raw kale
+arugula,arugula,0.25,vegetable,rocket|arugula leaves
+broccoli,broccoli,0.34,vegetable,broccoli florets|raw broccoli
+cauliflower,cauliflower,0.25,vegetable,raw cauliflower
+carrot,carrot,0.41,vegetable,carrots|raw carrot
+baby_carrot,baby carrots,0.41,vegetable,baby carrot|mini carrots
+celery,celery,0.16,vegetable,celery stalk
+bell_pepper_red,red bell pepper,0.31,vegetable,red pepper|bell pepper red
+bell_pepper_green,green bell pepper,0.2,vegetable,green pepper|bell pepper green
+onion,onion,0.4,vegetable,onions|raw onion
+garlic,garlic,1.49,vegetable,garlic clove|minced garlic
+zucchini,zucchini,0.17,vegetable,courgette|zucchinis
+eggplant,eggplant,0.25,vegetable,aubergine|eggplants
+mushroom,mushrooms,0.22,vegetable,mushroom|white mushrooms|button mushrooms
+asparagus,asparagus,0.2,vegetable,asparagus spears
+green_beans,green beans,0.31,vegetable,string beans
+peas,green peas,0.81,vegetable,peas|sweet peas
+corn,corn (kernels),0.86,vegetable,corn|sweet corn
+sweet_potato_baked,sweet potato (baked),0.9,vegetable,sweet potato|baked sweet potato
+potato_baked,baked potato,0.93,vegetable,potato|baked potato
+potato_boiled,potato (boiled),0.87,vegetable,boiled potato
+fries,french fries,3.12,sweets,fries|chips|french fried potatoes
+cabbage,cabbage,0.25,vegetable,green cabbage
+brussels_sprouts,brussels sprouts,0.43,vegetable,brussel sprouts
+beets,beets,0.43,vegetable,beet|beetroot
+radish,radish,0.16,vegetable,radishes
+pumpkin,pumpkin,0.26,vegetable,pumpkin puree|raw pumpkin
+butternut_squash,butternut squash,0.45,vegetable,squash|butternut
+oats_dry,oats (dry),3.89,grains,oats|rolled oats|dry oats|oatmeal dry
+oatmeal_cooked,oatmeal (cooked),0.71,grains,cooked oats|cooked oatmeal
+rice_white_cooked,white rice (cooked),1.3,grains,rice|cooked rice|white rice cooked
+rice_brown_cooked,brown rice (cooked),1.23,grains,brown rice|cooked brown rice
+quinoa_cooked,quinoa (cooked),1.2,grains,quinoa
+barley_cooked,barley (cooked),1.23,grains,pearled barley cooked|barley
+couscous_cooked,couscous (cooked),1.12,grains,couscous
+pasta_cooked,pasta (cooked),1.31,grains,noodles|cooked pasta|spaghetti cooked
+spaghetti_cooked,spaghetti (cooked),1.58,grains,spaghetti|cooked spaghetti
+bread_white,white bread,2.65,grains,bread|white loaf
+bread_whole_wheat,whole wheat bread,2.47,grains,whole wheat bread|wheat bread
+tortilla_flour,flour tortilla,3.1,grains,tortilla|flour wrap
+tortilla_corn,corn tortilla,2.18,grains,corn tortilla|corn wrap
+bagel_plain,plain bagel,2.5,grains,bagel
+pita,pita bread,2.75,grains,pita
+crackers_plain,plain crackers,4.3,grains,crackers|saltines
+granola,granola,4.7,grains,granola cereal
+cereal_cornflakes,corn flakes,3.57,grains,cornflakes|cereal corn flakes
+cereal_cheerios,oat cereal,3.8,grains,cheerios|oat cereal
+popcorn_airpopped,popcorn (air-popped),3.87,grains,popcorn
+chicken_breast_cooked,chicken breast (cooked),1.65,protein,chicken breast|grilled chicken|cooked chicken breast
+chicken_thigh_cooked,chicken thigh (cooked),2.09,protein,chicken thigh|cooked chicken thigh
+turkey_breast,turkey breast (cooked),1.35,protein,turkey|turkey breast
+beef_ground_cooked,ground beef (cooked),2.5,protein,ground beef|beef
+beef_steak_cooked,beef steak (cooked),2.71,protein,steak|beef steak
+pork_chop_cooked,pork chop (cooked),2.42,protein,pork chop|pork
+bacon,bacon (cooked),5.41,protein,bacon strips
+ham,ham,1.45,protein,deli ham|ham slices
+salmon_cooked,salmon (cooked),2.08,protein,salmon fillet|grilled salmon
+tuna_canned,"tuna (canned, in water)",1.16,protein,tuna fish|canned tuna
+shrimp_cooked,shrimp (cooked),0.99,protein,shrimp
+cod_cooked,cod (cooked),1.05,protein,cod fish
+tilapia_cooked,tilapia (cooked),1.28,protein,tilapia
+egg_whole,whole egg,1.55,protein,eggs|egg
+egg_white,egg white,0.52,protein,egg whites
+tofu_firm,tofu (firm),0.76,protein,tofu|soy tofu
+tempeh,tempeh,1.93,protein,soy tempeh
+lentils_cooked,lentils (cooked),1.16,protein,lentil|cooked lentils
+chickpeas_cooked,chickpeas (cooked),1.64,protein,chickpea|garbanzo beans
+black_beans_cooked,black beans (cooked),1.32,protein,black beans|beans black
+kidney_beans_cooked,kidney beans (cooked),1.27,protein,kidney beans
+pinto_beans_cooked,pinto beans (cooked),1.43,protein,pinto beans
+edamame,edamame,1.21,protein,soybeans|edamame beans
+almonds,almonds,5.79,fats,almond|raw almonds
+walnuts,walnuts,6.54,fats,walnut|raw walnuts
+cashews,cashews,5.53,fats,cashew|raw cashews
+peanut_butter,peanut butter,5.88,fats,pb|peanut butter spread
+sunflower_seeds,sunflower seeds,5.84,fats,sunflower seed
+chia_seeds,chia seeds,4.86,fats,chia
+flax_seeds,flax seeds,5.34,fats,flax|linseed
+olive_oil,olive oil,8.84,fats,oil|extra virgin olive oil|evoo
+canola_oil,canola oil,8.84,fats,rapeseed oil|vegetable oil
+butter,butter,7.17,fats,salted butter|unsalted butter
+margarine,margarine,7.17,fats,spread|butter substitute
+mayonnaise,mayonnaise,6.8,fats,mayo
+cream_cheese,cream cheese,3.42,dairy,cream cheese spread
+milk_whole,whole milk,0.6,dairy,milk|whole milk
+milk_skim,skim milk,0.34,dairy,skim milk|fat free milk
+milk_2pct,2% milk,0.5,dairy,two percent milk|2 percent milk
+yogurt_plain,plain yogurt,0.59,dairy,yogurt|plain yogurt
+yogurt_greek_plain,plain greek yogurt,0.59,dairy,greek yogurt|plain greek yogurt
+cheddar_cheese,cheddar cheese,4.03,dairy,cheese|cheddar
+mozzarella_cheese,mozzarella cheese,2.8,dairy,mozzarella
+parmesan,parmesan cheese,4.31,dairy,parm|parmesan
+cottage_cheese,cottage cheese,0.98,dairy,cottage cheese curds
+ice_cream_vanilla,vanilla ice cream,2.07,sweets,ice cream|vanilla ice cream
+chocolate_dark,dark chocolate,5.46,sweets,dark chocolate bar|chocolate
+cookie_choc_chip,chocolate chip cookie,4.88,sweets,cookie|cookies|choc chip cookie
+brownie,brownie,4.66,sweets,brownies
+cake_vanilla,vanilla cake,3.7,sweets,cake|vanilla cake slice
+donut_glazed,glazed donut,4.25,sweets,doughnut|glazed doughnut
+chips_potato,potato chips,5.36,sweets,chips|crisps
+soda_cola,cola soda,0.42,beverages,coke|cola|soft drink
+orange_juice,orange juice,0.45,beverages,oj|orange juice
+apple_juice,apple juice,0.46,beverages,apple juice drink
+coffee_black,coffee (black),0.0,beverages,coffee|black coffee
+tea_unsweet,tea (unsweetened),0.0,beverages,tea|black tea|green tea
